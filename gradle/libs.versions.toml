@@ -1,5 +1,5 @@
 [versions]
-androidGradle = "8.13.2"
+androidGradle = "9.5.3"
 guava = "28.1-jre"
 omniPlugin = "0.4.5"
 compileSdk = "33"
