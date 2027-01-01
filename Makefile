@@ -20,7 +20,7 @@ install-linux:
 android-home:
 	export ANDROID_HOME=/home/$(whoami)/Android/Sdk
 dependencies:
-	./gradlew androidDependencies
+	./gradlew :itf-chartizate-android:dependencies
 lint:
 	./gradlew lint test
 local-pipeline: dependencies lint b
