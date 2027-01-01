@@ -17,6 +17,9 @@ install-linux:
 	sudo sdkmanager "build-tools;27.0.3"
 	sudo sdkmanager "platform-tools" "platforms;android-28"
 	sudo sdkmanager "platforms;android-30"
+	sudo apt-get install jq
+	sudo apt-get install curl
+	curl https://services.gradle.org/versions/current
 android-home:
 	export ANDROID_HOME=/home/$(whoami)/Android/Sdk
 dependencies:
@@ -43,10 +46,6 @@ upgrade-gradle:
 		export GRADLE_VERSION=$$gradleOnlineVersion; \
 	fi; \
 	make upgrade
-install-linux:
-	sudo apt-get install jq
-	sudo apt-get install curl
-	curl https://services.gradle.org/versions/current
 deps-gradle-update:
 	curl -sL https://raw.githubusercontent.com/jesperancinha/project-signer/master/gradleUpdatesOne.sh | bash
 deps-plugins-update:
