@@ -3,7 +3,7 @@ updates:
   - package-ecosystem: "gradle"
     directories:
       - "/"
-      - "/app"
+      - "/itf-chartizate-android"
     schedule:
       interval: "yearly"
     groups:
